@@ -1,0 +1,33 @@
+{
+ "n": 4984,
+ "name": "Applied Minimalism Curator",
+ "function": "applied minimalism curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#a4f0c0",
+ "layout": "lamp",
+ "port": 49840,
+ "defaults": [
+  42.0,
+  10.5,
+  2.0,
+  7.0
+ ],
+ "result": [
+  31.5,
+  4.5,
+  24.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (minimalist corners)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"52\" r=\"24\" fill=\"none\" stroke=\"#a4f0c0\" stroke-width=\"6\"/><path d=\"M24 100 h72\" stroke=\"#a4f0c0\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
